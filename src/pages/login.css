@@ -1,0 +1,89 @@
+/* login.css */
+
+.login-wrapper {
+  min-height: 100vh;      /* penuh layar */
+  display: flex;
+  justify-content: center;
+  align-items: center;    /* center vertikal & horizontal */
+}
+
+.login-container {
+  background: #ffffff;
+  width: 360px;
+  padding: 45px 35px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 5px;
+  letter-spacing: 2px;
+}
+
+.logo .p {
+  color: red;
+}
+
+.subtext {
+  font-size: 12px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+h2 {
+  margin: 0 0 20px 0;
+  font-weight: bold;
+  text-align: left;
+  font-size: 22px;
+  color: #222;
+}
+
+input {
+  width: 100%;
+  padding: 14px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #c71a1a;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 14px;
+  background: #c71a1a;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 8px;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  background: #e21d1d;
+}
+
+.forgot {
+  display: block;
+  margin-top: 16px;
+  font-size: 12px;
+  text-decoration: none;
+  color: #666;
+  transition: 0.3s;
+}
+
+.forgot:hover {
+  color: #c71a1a;
+}
